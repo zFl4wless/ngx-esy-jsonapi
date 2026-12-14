@@ -1,5 +1,11 @@
 # [Unreleased]
 
+# [22.0.5]
+
+* Raises the minimum `qs` version to 6.17.2 to include query parsing, serialization, and performance fixes
+* Updates Angular to 22.3.3, Angular CLI/build to 22.3.1, zone.js to 0.16.4, and development dependencies through #49, #50, #51, #52, #54, #57, and #58
+* Updates the development-only `minimatch`, `cross-spawn`, and `css-what` dependencies to address security advisories
+
 # [22.0.4]
 
 * Links to the [live Angular playground](https://zfl4wless.github.io/ngx-esy-jsonapi/) with HTTP inspection, code examples, and light and dark themes
