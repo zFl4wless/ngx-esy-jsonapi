@@ -55,6 +55,6 @@
     "typescript": "~6.0.3",
     "typescript-eslint": "^8.74.0",
     "vitest": "^5.0.5",
-    "zone.js": "~0.16.3"
+    "zone.js": "~0.16.4"
   }
 }
